@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ubé Marketing</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: url('https://raw.githubusercontent.com/lean7jc/ube-marketing-assets/18707a8409effc37bc5a200afdfa411a696e903d/Background.png') no-repeat center center fixed;
+            background-size: cover;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        header {
+            text-align: center;
+            padding: 20px;
+        }
+        header img {
+            max-width: 300px;
+            animation: fadeIn 2s ease-in-out;
+        }
+        main {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+        .subscription {
+            background-color: rgba(0,0,0,0.5);
+            padding: 20px;
+            border-radius: 10px;
+        }
+        input[type="email"] {
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            margin-right: 10px;
+            width: 200px;
+        }
+        button {
+            padding: 10px 20px;
+            background: linear-gradient(45deg, #6a0dad, #9b30ff);
+            border: none;
+            border-radius: 5px;
+            color: white;
+            cursor: pointer;
+            transition: transform 0.3s ease, background 0.3s ease;
+        }
+        button:hover {
+            transform: scale(1.05);
+            background: linear-gradient(45deg, #9b30ff, #6a0dad);
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: rgba(0,0,0,0.6);
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="https://raw.githubusercontent.com/lean7jc/ube-marketing-assets-logo/c78cd1a1e62901b277148b7aeff82049783e3d69/Logo-Main-horizontal.png" alt="Ubé Marketing Logo">
+    </header>
+    <main>
+        <div class="subscription">
+            <h1>Stay Updated</h1>
+            <p>Subscribe to get the latest updates from Ubé Marketing</p>
+            <form>
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </main>
+    <footer>
+        &copy; 2025 Ubé Marketing. All Rights Reserved.
+    </footer>
+</body>
+</html>
